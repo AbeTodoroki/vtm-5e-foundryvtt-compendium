@@ -1,0 +1,109 @@
+{
+  "id": "vampire-the-masquerade-5e-compendium",
+  "title": "Vampire the Masquerade 5e Compendium",
+  "version": "2.0.0",
+  "url": "https://github.com/AbeTodoroki/vtm-5e-foundryvtt-compendium",
+  "manifest": "https://github.com/AbeTodoroki/vtm-5e-foundryvtt-compendium/releases/latest/download/module.json",
+  "download": "https://github.com/AbeTodoroki/vtm-5e-foundryvtt-compendium/releases/download/v2.0.0/module.zip",
+  "readme": "https://github.com/AbeTodoroki/vtm-5e-foundryvtt-compendium/blob/main/README.md",
+  "license": "https://github.com/AbeTodoroki/vtm-5e-foundryvtt-compendium/blob/main/LICENSE",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.363"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "wod5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "5.3.0",
+          "verified": "5.3.19"
+        }
+      }
+    ]
+  },
+  "packs": [
+    {
+      "name": "advantages-and-flaws",
+      "label": "Advantages & Flaws",
+      "path": "packs/advantages-and-flaws",
+      "type": "Item",
+      "system": "wod5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "clans",
+      "label": "Clans",
+      "path": "packs/clans",
+      "type": "Item",
+      "system": "wod5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "disciplines",
+      "label": "Disciplines",
+      "path": "packs/disciplines",
+      "type": "Item",
+      "system": "wod5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "loresheets",
+      "label": "Loresheets",
+      "path": "packs/loresheets",
+      "type": "Item",
+      "system": "wod5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "predator-type",
+      "label": "Predator Type",
+      "path": "packs/predator-type",
+      "type": "Item",
+      "system": "wod5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "resonances",
+      "label": "Resonances",
+      "path": "packs/resonances",
+      "type": "Item",
+      "system": "wod5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    }
+  ],
+  "authors": [
+    {
+      "name": "AbeTodoroki",
+      "url": "https://github.com/AbeTodoroki",
+      "flags": {}
+    }
+  ],
+  "description": "<p>Compendiums em português/inglês para <strong>Vampire: The Masquerade 5ª Ed</strong> (sistema <strong>wod5e</strong>).</p><ul><li><strong>Advantages &amp; Flaws</strong> — méritos, flaws e backgrounds</li><li><strong>Loresheets</strong> — loresheets por livro (níveis 1–5)</li><li><strong>Disciplines</strong> — poderes de disciplina</li><li><strong>Clans</strong> — clãs</li><li><strong>Predator Type</strong> — tipos de predador</li><li><strong>Resonances</strong> — ressonâncias</li></ul>",
+  "flags": {}
+}
